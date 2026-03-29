@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remodex — Control Codex from your iPhone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <div class="logo-icon"></div>
+        <span class="logo-text">Remodex</span>
+      </div>
+      <div class="nav-right">
+        <a href="https://github.com" class="github-badge" target="_blank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          Open source on GitHub
+          <span class="star-count">★ 1728</span>
+        </a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-heading">Control Codex from your iPhone.</h1>
+        <p class="hero-body">Open-source iPhone bridge for Codex. The app stays lightweight, the repo stays on your machine, and every active run remains readable while you move. End-to-end encrypted.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary">Download Now</a>
+          <div class="npm-command">
+            <code>npm i -g remodex@latest</code>
+            <button class="copy-btn" data-copy="npm i -g remodex@latest" aria-label="Copy">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-mask"></div>
+        <img src="https://placehold.co/600x400/1a1a1a/444?text=App+Preview" alt="Remodex App Preview" class="hero-image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PREVIEW -->
+  <section class="section preview-section">
+    <div class="container">
+      <div class="section-label">Preview</div>
+      <h2 class="section-heading">See it in action.</h2>
+      <div class="preview-grid">
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+1" alt="App screenshot 1" /></div>
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+2" alt="App screenshot 2" /></div>
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+3" alt="App screenshot 3" /></div>
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+4" alt="App screenshot 4" /></div>
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+5" alt="App screenshot 5" /></div>
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+6" alt="App screenshot 6" /></div>
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+7" alt="App screenshot 7" /></div>
+        <div class="preview-item"><img src="https://placehold.co/200x400/1a1a1a/333?text=Screenshot+8" alt="App screenshot 8" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERFACE -->
+  <section class="section interface-section">
+    <div class="container">
+      <div class="section-label">Interface</div>
+      <h2 class="section-heading">Built for focus.</h2>
+      <div class="interface-grid">
+        <div class="icard">
+          <div class="icard-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Live control</h3>
+          <p>Fast mode, Plan mode, steer active runs, and queue follow-up prompts — all without restarting.</p>
+        </div>
+        <div class="icard">
+          <div class="icard-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v1a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9"/><line x1="12" y1="12" x2="12" y2="15"/></svg>
+          </div>
+          <h3>Git from iPhone</h3>
+          <p>Commit, push, pull, branch, stash, and inspect diffs. The full git workflow from your pocket.</p>
+        </div>
+        <div class="icard">
+          <div class="icard-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3>Secure pairing</h3>
+          <p>QR bootstrap with E2E encryption. Trusted devices auto-reconnect — no re-scan needed.</p>
+        </div>
+        <div class="icard">
+          <div class="icard-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>@files, $skills, /commands</h3>
+          <p>Reference files with @, invoke skills with $, run /review, /status, or /subagents to spawn parallel agents.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section features-section">
+    <div class="container">
+      <div class="section-label">Features</div>
+      <h2 class="section-heading">Everything you need. Nothing you don't.</h2>
+      <div class="features-grid">
+        <div class="fcard">
+          <div class="fcard-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h4>End-to-End Encrypted</h4>
+          <p>X25519 key exchange with AES-256-GCM. The transport layer cannot decrypt your code.</p>
+        </div>
+        <div class="fcard">
+          <div class="fcard-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h4>QR Code Pairing</h4>
+          <p>Scan once to establish a cryptographic session. No accounts, no cloud.</p>
+        </div>
+        <div class="fcard">
+          <div class="fcard-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h4>Interactive Modes</h4>
+          <p>Fast mode for low-latency iteration. Plan mode for structured thinking.</p>
+        </div>
+        <div class="fcard">
+          <div class="fcard-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v1a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9"/><line x1="12" y1="12" x2="12" y2="15"/></svg>
+          </div>
+          <h4>Git from iPhone</h4>
+          <p>Commit, push, pull, and switch branches without touching your Mac.</p>
+        </div>
+        <div class="fcard">
+          <div class="fcard-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </div>
+          <h4>Task Steering</h4>
+          <p>Steer active runs mid-execution. Queue follow-up prompts without restarting.</p>
+        </div>
+        <div class="fcard">
+          <div class="fcard-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h4>Desktop Sync</h4>
+          <p>Shared thread history with Codex.app. Resume sessions with <code>remodex resume</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SETUP -->
+  <section class="section setup-section">
+    <div class="container">
+      <div class="section-label">Setup</div>
+      <h2 class="section-heading">Three moves, then you're in.</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Install the bridge</h3>
+            <p>One npm command sets up the Node.js bridge on your Mac.</p>
+            <div class="code-block">
+              <code>npm i -g remodex@latest</code>
+              <button class="copy-btn" data-copy="npm i -g remodex@latest" aria-label="Copy">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Run remodex up</h3>
+            <p>Start the bridge, connect to Codex, and print a QR code.</p>
+            <div class="code-block">
+              <code>remodex up</code>
+              <button class="copy-btn" data-copy="remodex up" aria-label="Copy">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Scan QR code and check status</h3>
+            <p>Scan the QR from the iOS app to pair, then verify the bridge is live.</p>
+            <div class="code-block">
+              <code>remodex status</code>
+              <button class="copy-btn" data-copy="remodex status" aria-label="Copy">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECURITY -->
+  <section class="section security-section">
+    <div class="container">
+      <div class="security-inner">
+        <h2 class="section-heading">Security by default</h2>
+        <p class="security-body">Every session begins with a fresh X25519 ephemeral key exchange. Application payloads are encrypted with AES-256-GCM and protected by monotonic counters against replay attacks. The transport layer observes connection metadata but cannot decrypt your code.</p>
+        <div class="security-tags">
+          <span class="tag">X25519</span>
+          <span class="tag">AES-256-GCM</span>
+          <span class="tag">Ed25519</span>
+          <span class="tag">HKDF-SHA256</span>
+          <span class="tag">Replay protection</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-inner">
+        <h2 class="cta-heading">Your iPhone steers. Your Mac runs.</h2>
+        <p class="cta-sub">Open source. Local-first. End-to-end encrypted. No accounts, no cloud, no telemetry.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn btn-primary">Download Now</a>
+          <a href="https://github.com" class="btn btn-outline" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <div class="logo-icon"></div>
+          <span class="logo-text">Remodex</span>
+        </div>
+        <nav class="footer-links">
+          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <span class="footer-license">ISC License</span>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
