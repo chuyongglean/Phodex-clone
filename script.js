@@ -1,5 +1,5 @@
 // ── Theme Toggle ──
-const html = document.documentElement;
+const html   = document.documentElement;
 const toggle = document.getElementById('themeToggle');
 
 const saved = localStorage.getItem('theme');
@@ -19,27 +19,24 @@ document.querySelectorAll('.theme-card').forEach(card => {
   });
 });
 
-// ── Scroll-triggered fade-in ──
+// ── Scroll reveal ──
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
+      entry.target.classList.add('visible');
       observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+}, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
 
-document.querySelectorAll('.fcard, .pcard, .rcard, .theme-card, .ai-chat-window').forEach(el => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(16px)';
-  el.style.transition = 'opacity 0.45s ease, transform 0.45s ease';
+document.querySelectorAll('.bento-card, .pcard, .rcard, .theme-card, .chat-window, .hero-chip').forEach(el => {
+  el.classList.add('reveal');
   observer.observe(el);
 });
 
-// ── Active nav link highlight ──
-const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav-links a');
+// ── Active nav link ──
+const sections  = document.querySelectorAll('section[id]');
+const navLinks  = document.querySelectorAll('.nav-links a');
 
 const navObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
